@@ -1,0 +1,13 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Configurar GenDock</title>
+<style>
+*{box-sizing:border-box}body{background:#242629;color:#f6f7fa;margin:10px 12px;font:13px/1.35 "Segoe UI",sans-serif}strong{color:#8ce5ce}p{margin:5px 0 10px;color:#d0d5da}
+input,button{font:inherit;border:1px solid #525b65;background:#17191e;color:#f7fbff;border-radius:5px;padding:7px}input{width:100%;margin:5px 0 7px}button{cursor:pointer}#save{background:#8ce5ce;color:#112620;font-weight:bold}button:disabled{opacity:.5}#status{display:block;color:#ffce85;margin-top:6px}
+</style><body>
+<strong id="name">GenDock</strong><p id="desc"></p>
+<form><label for="url" id="label">URL privada del webhook</label>
+<input id="url" type="password" autocomplete="off" spellcheck="false" placeholder="Pega la URL local del configurador">
+<button id="save" type="submit" disabled>Guardar</button>
+<button id="clear" type="button" disabled>Desvincular</button>
+<span id="status" role="status">Abre esta acción desde Stream Dock.</span></form>
+<p>La URL se guarda en el perfil. Mantenla en privado. «ENVÍO» indica el intento, no el resultado.</p>
+<script src="common.js"></script><script src="settings.js"></script></body></html>

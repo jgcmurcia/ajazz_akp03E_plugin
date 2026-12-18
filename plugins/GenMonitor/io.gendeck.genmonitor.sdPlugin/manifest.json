@@ -1,0 +1,45 @@
+{
+  "Actions": [
+    {
+      "Icon": "icons/panel.png",
+      "Name": "Monitor · todo en uno",
+      "Tooltip": "Mira el uso de CPU, RAM y GPU. Toca para cambiar de vista. Mantén un segundo y suelta para fijarla o liberarla.",
+      "UUID": "io.gendeck.genmonitor.panel",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/start.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ]
+    }
+  ],
+  "SDKVersion": 3,
+  "Name": "GenMonitor",
+  "Author": "Gen Suite",
+  "Version": "0.2.1",
+  "Description": "Uso de CPU, RAM y GPU, temperaturas disponibles, VRAM, red y disco en una tecla.",
+  "Category": "GenMonitor",
+  "CategoryIcon": "icons/panel.png",
+  "Icon": "icons/panel.png",
+  "CodePathWin": "plugin/index.js",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "Nodejs": {
+    "Version": "20"
+  }
+}

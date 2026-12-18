@@ -1,0 +1,31 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenDock · Automatización local</title>
+<style>body{background:#101827;color:#edfaf8;max-width:760px;margin:2em auto;padding:0 12px;font:16px/1.5 system-ui}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:10px}input,textarea,button{box-sizing:border-box;font:inherit;width:100%;padding:7px;background:#1f3047;color:white;border:1px solid #496385;border-radius:6px}button{background:#77e6cf;color:#09171d;cursor:pointer;margin:12px 0;font-weight:bold}textarea{font:14px monospace}p{color:#cbd9ed}#msg{color:#ffcf77}</style>
+<h1>GenDock · Casa</h1>
+<p>Se genera un identificador de webhook nuevo en este equipo. Guarda el resultado en privado. Completa solo las entidades que uses. Usa la dirección local de Home Assistant sin ruta final.</p>
+<label>Home Assistant<input id="site" placeholder="https://casa.local:8123"></label>
+<section id="form"></section>
+<p>El modo descanso limita el volumen al 5 % y pausa la limpieza si está activa. El botón de retorno envía el robot a su base. El enchufe y las luces alternan su estado. La prueba crea una notificación en Home Assistant.</p>
+<button id="go">Generar mi automatización</button><div id="msg" role="status"></div>
+<h2>1 · Automatización</h2><p>Crea una automatización vacía en Home Assistant. Abre el editor YAML, pega todo el contenido y guarda.</p>
+<textarea id="yaml" rows="15" readonly></textarea>
+<h2>2 · Dirección para las teclas</h2><p>Guarda esta dirección en GenDock y usa primero la tecla de prueba. La acción de n8n tiene su propio webhook de n8n. Con HTTP, la URL viaja en claro en la red local.</p>
+<input id="out" readonly>
+<script>
+/*COMMON*/
+/*GENERATOR*/
+const get=id=>document.getElementById(id);
+for(const [id,title,domain] of fields){
+ const l=document.createElement('label'),x=document.createElement('input');
+ x.id=id;x.placeholder=domain+'.ejemplo';l.append(title,x);get('form').append(l);
+}
+const secret='gendock_'+Array.from(crypto.getRandomValues(new Uint8Array(24)),n=>n.toString(16).padStart(2,'0')).join('');
+get('go').onclick=()=>{
+ get('yaml').value=get('out').value='';
+ try{
+ const f=Object.fromEntries(fields.map(([id])=>[id,get(id).value.trim()]));
+ const r=generate(get('site').value,secret,f);
+ get('yaml').value=r.yaml;get('out').value=r.url;get('msg').textContent='Funciones activadas · '+r.enabled.join(', ');
+ }catch(e){get('msg').textContent=e.message}
+};
+</script></html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenMonitor</title>
+<style>
+*{box-sizing:border-box}body{margin:10px 12px;color:#eff4fa;background:#222429;font:13px/1.4 "Segoe UI",sans-serif}
+form{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px 10px;margin:6px 0}
+label{font-weight:600;display:block;min-width:0}select,button{padding:5px 6px;border-radius:5px;font:inherit}
+select{margin-top:4px;width:100%;border:1px solid #536576;color:white;background:#141a22;font-weight:400}
+button{color:#0a1a28;background:#8cd7ff;border:0;font-weight:700;cursor:pointer;padding:6px 13px}
+button:disabled{opacity:.55}#status{font-size:12px;color:#f6cb83}.all{grid-column:1/-1}
+.row{display:flex;align-items:center;gap:12px}p{margin:5px 0 9px;color:#c6d4e4}
+section{padding:7px 10px;background:#141b24;border-radius:8px;margin:10px 0}
+section div{margin:3px 0;color:#e3edf6;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#cpu{color:#81d0ff}#gpu{color:#68ebbe}#ram{color:#d2bdff}
+#note{color:#ffd48f;font-size:12px}b{color:#eef6ff}
+</style></head>
+<body>
+<p><b>Toca</b> para cambiar de vista. <b>Mantén 1 s y suelta</b> para fijar o liberar la vista actual.</p>
+<form id="config">
+<label class="all">Tarjeta gráfica<select id="card"><option value="">Automática</option></select></label>
+<label>Vista inicial<select id="home"><option value="0">CPU · RAM · GPU</option><option value="1">Detalle</option><option value="2">Red y disco</option></select></label>
+<label>Volver al inicio<select id="back"><option value="5">Tras 5 s</option><option value="8" selected>Tras 8 s</option><option value="15">Tras 15 s</option><option value="30">Tras 30 s</option><option value="0">Nunca</option></select></label>
+<div class="row all"><button id="save" disabled>Guardar</button><span id="status" role="status">Conectando…</span></div></form>
+<section><div id="cpu"></div><div id="ram"></div><div id="gpu"></div><div id="vram"></div><div id="net"></div><div id="disk"></div><div id="note">Esperando las lecturas del equipo…</div></section>
+<p>En automático se selecciona la gráfica con más memoria dedicada. La marca blanca indica el pico del último minuto. La raya amarilla superior indica que la vista está fija.</p>
+<script src="settings.js"></script>
+</body></html>

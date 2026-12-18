@@ -1,0 +1,65 @@
+{
+  "Name": "GenPC",
+  "Description": "Accesos rápidos de Windows, dos por tecla.",
+  "Category": "GenPC",
+  "io.gendeck.genpc.k1": {
+    "Name": "01 · ESCRITORIO / VENTANAS",
+    "Tooltip": "Mostrar u ocultar el escritorio. Mantén 0,7 s y suelta para la segunda acción. Vista de tareas."
+  },
+  "io.gendeck.genpc.k2": {
+    "Name": "02 · ARCHIVOS / DESCARGAS",
+    "Tooltip": "Explorador de archivos. Mantén 0,7 s y suelta para la segunda acción. Abrir la carpeta Descargas."
+  },
+  "io.gendeck.genpc.k3": {
+    "Name": "03 · RECORTE / CAPTURA",
+    "Tooltip": "Recortar una zona de la pantalla. Mantén 0,7 s y suelta para la segunda acción. Guardar captura completa."
+  },
+  "io.gendeck.genpc.k4": {
+    "Name": "04 · TAREAS / AJUSTES",
+    "Tooltip": "Administrador de tareas. Mantén 0,7 s y suelta para la segunda acción. Configuración de Windows."
+  },
+  "io.gendeck.genpc.k5": {
+    "Name": "05 · HISTORIAL / CALC",
+    "Tooltip": "Historial del portapapeles. Mantén 0,7 s y suelta para la segunda acción. Calculadora."
+  },
+  "io.gendeck.genpc.k6": {
+    "Name": "06 · BLOQUEAR / SUSPENDER",
+    "Tooltip": "Bloquear sesión. Mantén 1,5 s y suelta para la segunda acción. Suspender el PC al soltar después de 1,5 segundos."
+  },
+  "io.gendeck.genpc.k7": {
+    "Name": "07 · SONIDO / MEZCLADOR",
+    "Tooltip": "Ajustes de sonido. Mantén 0,7 s y suelta para la segunda acción. Volumen y salida por aplicación."
+  },
+  "io.gendeck.genpc.k8": {
+    "Name": "08 · PROYECTAR / BLUETOOTH",
+    "Tooltip": "Duplicar o extender las pantallas. Mantén 0,7 s y suelta para la segunda acción. Dispositivos Bluetooth."
+  },
+  "io.gendeck.genpc.k9": {
+    "Name": "09 · REABRIR / PESTAÑA",
+    "Tooltip": "Recuperar la última pestaña cerrada. Mantén 0,7 s y suelta para la segunda acción. Nueva pestaña."
+  },
+  "io.gendeck.genpc.k10": {
+    "Name": "10 · ORGANIZAR / CONECTAR",
+    "Tooltip": "Diseños de ventanas de Windows 11. Mantén 0,7 s y suelta para la segunda acción. Transmitir a una pantalla inalámbrica."
+  },
+  "io.gendeck.genpc.k11": {
+    "Name": "11 · BUSCAR / EJECUTAR",
+    "Tooltip": "Buscar en Windows. Mantén 0,7 s y suelta para la segunda acción. Abrir Ejecutar."
+  },
+  "io.gendeck.genpc.k12": {
+    "Name": "12 · EMOJIS / DICTADO",
+    "Tooltip": "Panel de emojis. Mantén 0,7 s y suelta para la segunda acción. Dictado de Windows en el campo activo."
+  },
+  "io.gendeck.genpc.pestanas": {
+    "Name": "Ruleta · PESTAÑAS",
+    "Tooltip": "Gira para ir a la pestaña anterior o siguiente. Pulsa para recuperar la última cerrada."
+  },
+  "io.gendeck.genpc.zoom": {
+    "Name": "Ruleta · ZOOM",
+    "Tooltip": "Gira para reducir o ampliar en el navegador. Pulsa para restablecer el 100 %."
+  },
+  "io.gendeck.genpc.escritorios": {
+    "Name": "Ruleta · MESAS",
+    "Tooltip": "Gira entre escritorios virtuales existentes. Pulsa para ver la Vista de tareas."
+  }
+}

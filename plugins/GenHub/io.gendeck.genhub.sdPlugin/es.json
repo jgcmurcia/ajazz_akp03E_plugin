@@ -1,0 +1,17 @@
+{
+  "Name": "GenHub",
+  "Category": "GenHub",
+  "Description": "Heimdall y tus servicios web en una tecla.",
+  "io.gendeck.genhub.selector": {
+    "Name": "Servicios · selector",
+    "Tooltip": "Toca para avanzar. Mantén 0,65 s y suelta para abrir el servicio visible."
+  },
+  "io.gendeck.genhub.dial": {
+    "Name": "Ruleta · girar y abrir",
+    "Tooltip": "Añade también el selector en una tecla. Gira para elegir un servicio y pulsa para abrirlo."
+  },
+  "io.gendeck.genhub.direct": {
+    "Name": "Acceso doble",
+    "Tooltip": "Abre un servicio con un toque y otro al mantener y soltar."
+  }
+}

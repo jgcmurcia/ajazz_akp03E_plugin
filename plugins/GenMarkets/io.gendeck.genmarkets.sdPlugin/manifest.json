@@ -1,0 +1,45 @@
+{
+  "Name": "GenMarkets",
+  "Category": "GenMarkets",
+  "Icon": "icons/key.png",
+  "CategoryIcon": "icons/key.png",
+  "Description": "Cotizaciones indicativas y sesión ordinaria de Nueva York.",
+  "Version": "0.2.1",
+  "SDKVersion": 3,
+  "Author": "Gen Suite",
+  "CodePathWin": "plugin/runtime.js",
+  "Nodejs": {
+    "Version": "20"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "Actions": [
+    {
+      "Name": "Mercados · lista y reloj",
+      "UUID": "io.gendeck.genmarkets.panel",
+      "Icon": "icons/key.png",
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/key.png",
+          "FontSize": "9",
+          "TitleAlignment": "bottom"
+        }
+      ],
+      "Tooltip": "Toca para avanzar. Mantén 0,8 s y suelta para fijar o liberar.",
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true
+    }
+  ]
+}

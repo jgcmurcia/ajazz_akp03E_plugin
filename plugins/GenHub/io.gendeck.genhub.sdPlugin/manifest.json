@@ -1,0 +1,82 @@
+{
+  "Name": "GenHub",
+  "Category": "GenHub",
+  "Author": "Gen Suite",
+  "Version": "0.2.1",
+  "Description": "Heimdall y tus servicios web en una tecla.",
+  "Icon": "icons/selector.png",
+  "CategoryIcon": "icons/selector.png",
+  "SDKVersion": 3,
+  "CodePath": "index.html",
+  "Actions": [
+    {
+      "Icon": "icons/selector.png",
+      "Name": "Servicios · selector",
+      "UUID": "io.gendeck.genhub.selector",
+      "Tooltip": "Toca para avanzar. Mantén 0,65 s y suelta para abrir el servicio visible.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/selector.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "DisableAutomaticStates": true,
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false
+    },
+    {
+      "Icon": "icons/dial.png",
+      "Name": "Ruleta · girar y abrir",
+      "UUID": "io.gendeck.genhub.dial",
+      "Tooltip": "Añade también el selector en una tecla. Gira para elegir un servicio y pulsa para abrirlo.",
+      "Controllers": [
+        "Knob"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/dial.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "DisableAutomaticStates": true,
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false
+    },
+    {
+      "Icon": "icons/direct.png",
+      "Name": "Acceso doble",
+      "UUID": "io.gendeck.genhub.direct",
+      "Tooltip": "Abre un servicio con un toque y otro al mantener y soltar.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/direct.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "DisableAutomaticStates": true,
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "2.9"
+  }
+}

@@ -1,0 +1,9 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>GenServer</title>
+<style>body{background:#20232b;color:#f5f8ff;font:13px/1.45 "Segoe UI",sans-serif;margin:12px}p{color:#c6d6e8;margin:6px 0}label{display:block;margin:5px 0}input,select,button{box-sizing:border-box;font:inherit;color:white;border:1px solid #495869;border-radius:5px;padding:5px;background:#141e2c}select,#host{width:100%}#assets{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:2px;background:#121923;padding:6px}button{background:#6cdcc1;color:#122535;padding:6px 14px;cursor:pointer}#status{color:#ffdc91}</style>
+<h3>GenServer</h3><p>Consulta Linux por SSH con una clave ya configurada. Al guardar se envía el lector de Python de este paquete a la entrada estándar de python3. No se instala nada en el servidor.</p>
+<label>Alias de OpenSSH<input id="host" autocomplete="off" placeholder="mi-servidor"></label>
+<p>Comprueba primero la conexión desde Windows. Deja el alias vacío para desactivar las consultas.</p>
+<label>Vista inicial<select id="home"><option value="0">Servidor</option><option value="1">Docker</option><option value="2">Discos</option><option value="3">SAI</option><option value="4">Red</option><option value="5">Salud</option></select></label>
+<label>Consulta<select id="interval"><option value="15">15 segundos</option><option value="30">30 segundos</option><option value="60">1 minuto</option><option value="120">2 minutos</option></select></label><p>Un toque para avanzar. Mantén 0,8 s y suelta para fijar o liberar la vista.</p>
+<button id="save" disabled>Guardar</button> <span id="status"></span>
+<script src="panel.js"></script></html>

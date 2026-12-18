@@ -1,0 +1,37 @@
+{
+  "Name": "GenDock",
+  "Category": "GenDock",
+  "Description": "Home Assistant y n8n mediante webhooks locales",
+  "io.gendeck.gendock.descanso": {
+    "Name": "Modo descanso",
+    "Tooltip": "Limita el volumen del reproductor al 5 % si está por encima de ese nivel. Pausa el robot si está limpiando. No programa la reanudación."
+  },
+  "io.gendeck.gendock.enchufe": {
+    "Name": "Enchufe",
+    "Tooltip": "Enciende o apaga el interruptor o enchufe elegido."
+  },
+  "io.gendeck.gendock.base": {
+    "Name": "Robot a la base",
+    "Tooltip": "Pide al robot que vuelva a su base salvo que ya esté allí o de camino."
+  },
+  "io.gendeck.gendock.media": {
+    "Name": "Reproducir o pausar",
+    "Tooltip": "Alterna entre reproducción y pausa en un reproductor compatible con Home Assistant."
+  },
+  "io.gendeck.gendock.sai": {
+    "Name": "SAI al móvil",
+    "Tooltip": "Envía el estado del SAI, su carga y la tensión de batería a tu grupo de notificaciones. La carga no mide la salud de la batería."
+  },
+  "io.gendeck.gendock.flujo": {
+    "Name": "Ejecutar flujo · n8n",
+    "Tooltip": "Activa tu flujo de n8n con una petición POST al webhook configurado."
+  },
+  "io.gendeck.gendock.luces": {
+    "Name": "Luces · brillo y encendido",
+    "Tooltip": "Gira para ajustar el brillo en pasos del 5 %. Pulsa para encender o apagar la luz."
+  },
+  "io.gendeck.gendock.prueba": {
+    "Name": "Prueba de conexión",
+    "Tooltip": "Crea un aviso en la campana de Home Assistant sin actuar sobre ningún aparato."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "Name": "GenMonitor",
+  "Category": "GenMonitor",
+  "Description": "Uso de CPU, RAM y GPU, temperaturas disponibles, VRAM, red y disco en una tecla.",
+  "io.gendeck.genmonitor.panel": {
+    "Name": "Monitor · todo en uno",
+    "Tooltip": "Mira el uso de CPU, RAM y GPU. Toca para cambiar de vista. Mantén un segundo y suelta para fijarla o liberarla."
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "Actions": [
+    {
+      "Icon": "icons/k1.png",
+      "Name": "01 · ESCRITORIO / VENTANAS",
+      "Tooltip": "Mostrar u ocultar el escritorio. Mantén 0,7 s y suelta para la segunda acción. Vista de tareas.",
+      "UUID": "io.gendeck.genpc.k1",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k1.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k2.png",
+      "Name": "02 · ARCHIVOS / DESCARGAS",
+      "Tooltip": "Explorador de archivos. Mantén 0,7 s y suelta para la segunda acción. Abrir la carpeta Descargas.",
+      "UUID": "io.gendeck.genpc.k2",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k2.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k3.png",
+      "Name": "03 · RECORTE / CAPTURA",
+      "Tooltip": "Recortar una zona de la pantalla. Mantén 0,7 s y suelta para la segunda acción. Guardar captura completa.",
+      "UUID": "io.gendeck.genpc.k3",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k3.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k4.png",
+      "Name": "04 · TAREAS / AJUSTES",
+      "Tooltip": "Administrador de tareas. Mantén 0,7 s y suelta para la segunda acción. Configuración de Windows.",
+      "UUID": "io.gendeck.genpc.k4",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k4.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k5.png",
+      "Name": "05 · HISTORIAL / CALC",
+      "Tooltip": "Historial del portapapeles. Mantén 0,7 s y suelta para la segunda acción. Calculadora.",
+      "UUID": "io.gendeck.genpc.k5",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k5.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k6.png",
+      "Name": "06 · BLOQUEAR / SUSPENDER",
+      "Tooltip": "Bloquear sesión. Mantén 1,5 s y suelta para la segunda acción. Suspender el PC al soltar después de 1,5 segundos.",
+      "UUID": "io.gendeck.genpc.k6",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k6.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k7.png",
+      "Name": "07 · SONIDO / MEZCLADOR",
+      "Tooltip": "Ajustes de sonido. Mantén 0,7 s y suelta para la segunda acción. Volumen y salida por aplicación.",
+      "UUID": "io.gendeck.genpc.k7",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k7.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k8.png",
+      "Name": "08 · PROYECTAR / BLUETOOTH",
+      "Tooltip": "Duplicar o extender las pantallas. Mantén 0,7 s y suelta para la segunda acción. Dispositivos Bluetooth.",
+      "UUID": "io.gendeck.genpc.k8",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k8.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k9.png",
+      "Name": "09 · REABRIR / PESTAÑA",
+      "Tooltip": "Recuperar la última pestaña cerrada. Mantén 0,7 s y suelta para la segunda acción. Nueva pestaña.",
+      "UUID": "io.gendeck.genpc.k9",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k9.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k10.png",
+      "Name": "10 · ORGANIZAR / CONECTAR",
+      "Tooltip": "Diseños de ventanas de Windows 11. Mantén 0,7 s y suelta para la segunda acción. Transmitir a una pantalla inalámbrica.",
+      "UUID": "io.gendeck.genpc.k10",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k10.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k11.png",
+      "Name": "11 · BUSCAR / EJECUTAR",
+      "Tooltip": "Buscar en Windows. Mantén 0,7 s y suelta para la segunda acción. Abrir Ejecutar.",
+      "UUID": "io.gendeck.genpc.k11",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k11.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/k12.png",
+      "Name": "12 · EMOJIS / DICTADO",
+      "Tooltip": "Panel de emojis. Mantén 0,7 s y suelta para la segunda acción. Dictado de Windows en el campo activo.",
+      "UUID": "io.gendeck.genpc.k12",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/k12.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/pestanas.png",
+      "Name": "Ruleta · PESTAÑAS",
+      "Tooltip": "Gira para ir a la pestaña anterior o siguiente. Pulsa para recuperar la última cerrada.",
+      "UUID": "io.gendeck.genpc.pestanas",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Knob"
+      ],
+      "States": [
+        {
+          "Image": "icons/pestanas.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/zoom.png",
+      "Name": "Ruleta · ZOOM",
+      "Tooltip": "Gira para reducir o ampliar en el navegador. Pulsa para restablecer el 100 %.",
+      "UUID": "io.gendeck.genpc.zoom",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Knob"
+      ],
+      "States": [
+        {
+          "Image": "icons/zoom.png"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/escritorios.png",
+      "Name": "Ruleta · MESAS",
+      "Tooltip": "Gira entre escritorios virtuales existentes. Pulsa para ver la Vista de tareas.",
+      "UUID": "io.gendeck.genpc.escritorios",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Knob"
+      ],
+      "States": [
+        {
+          "Image": "icons/escritorios.png"
+        }
+      ]
+    }
+  ],
+  "SDKVersion": 3,
+  "Name": "GenPC",
+  "Author": "Gen Suite",
+  "Version": "0.2.1",
+  "Description": "Accesos rápidos de Windows, dos por tecla.",
+  "Category": "GenPC",
+  "CategoryIcon": "icons/k1.png",
+  "Icon": "icons/k1.png",
+  "CodePathWin": "plugin/index.js",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "Nodejs": {
+    "Version": "20"
+  }
+}

@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>GenAudio</title>
+<style>
+*{box-sizing:border-box}body{margin:9px 13px;background:#222429;color:#f2f6f9;font:13px/1.35 "Segoe UI",sans-serif}p{color:#c6cfd8;margin:4px 0 8px}strong{color:#83d6ff}label{display:block;margin:4px 0;font-weight:600}select,input,button{background:#12161c;color:white;border:1px solid #57616c;padding:4px;font:inherit;border-radius:4px}select{width:100%}input[type=number]{width:70px}button{background:#94dcff;color:#081d2e;font-weight:bold;padding:6px 12px;cursor:pointer}button:disabled{opacity:.5}#status{display:block;color:#ffdb95;margin:7px 0}.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.line select{width:auto}details{margin-top:8px}summary{cursor:pointer;color:#a7d7e2}#label0{color:#ffbf65}#label1{color:#79d4ff}#label2{color:#c5abff}
+</style><body>
+<strong>GenAudio · Ajustes de todas las teclas</strong>
+<p id="info">El fondo de color identifica la salida de Windows. Las barras verdes indican señal. M indica silencio.</p>
+<label id="label0">Altavoz<select id="device0"></select></label>
+<label id="label1">Auriculares<select id="device1"></select></label>
+<label id="label2">Salida auxiliar<select id="device2"></select></label>
+<label><input id="comms" type="checkbox" checked> Cambiar también la salida de comunicaciones</label>
+<div class="line"><label>Ruleta <select id="step"><option value="1">1 %</option><option value="2" selected>2 %</option><option value="3">3 %</option><option value="5">5 %</option></select></label>
+<label>Tope al pasar a AUX <input id="cap" type="number" min="0" max="99" step="1" value="0"> %</label></div>
+<p>0 desactiva el tope. Solo baja el volumen al cambiar. No limita la ruleta.</p>
+<button id="save" disabled>Guardar</button>
+<span id="status" role="status">Conectando con el plugin…</span>
+<details><summary>Diagnóstico</summary><p id="diag"></p></details>
+<script src="settings.js"></script></body></html>

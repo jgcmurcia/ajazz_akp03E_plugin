@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src ws://127.0.0.1:*; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>GenHub · Servicios</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#20232b;color:#eff4fa;font:13px/1.42 "Segoe UI",sans-serif;max-width:740px;padding:10px 12px 20px}
+[hidden]{display:none!important}h1{font-size:23px;margin:6px 0}h2{font-size:15px;margin:0}p{margin:4px 0 8px;color:#bfccdb}
+button,input,textarea,select{font:inherit;color:#f6f8fc;background:#101823;border:1px solid #485b70;border-radius:6px;min-width:0;padding:6px 7px}
+label{display:block;font-weight:600}label input,label select,textarea{width:100%;margin-top:4px;font-weight:400}
+input[type=checkbox]{width:auto;margin:0 6px 0 0;accent-color:#69e0c4}
+button,summary{cursor:pointer}button{background:#324259;border-color:transparent;font-weight:600}button:hover{border-color:#9bd5e7}
+button.on{color:#ffd380}button.good{background:#70e1c5;color:#09221e}button:disabled{opacity:.5;cursor:default}
+small{display:block;color:#9eb4cb;font-size:12px;margin:4px 0}
+#bar{position:sticky;top:0;background:#20232b;padding:4px 0 8px;z-index:3;display:flex;align-items:center;border-bottom:1px solid #3b485a;gap:12px;margin-bottom:9px}
+#status{font-size:12px;color:#ffd483;flex:1;overflow-wrap:anywhere}
+.block{padding:10px;background:#151e2a;border-radius:9px;margin:9px 0}
+summary{font-weight:bold;color:#9de7dc}details[open] summary{margin-bottom:8px}
+.row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:7px 0}
+.row label{flex:1;min-width:104px}
+.item{border-bottom:1px solid #3a4857;padding:8px 0}
+.item .title{display:flex;align-items:stretch;gap:4px}.title input{flex:1;min-width:45px}
+.item button{font-size:16px;padding:3px 8px}.item .addr{width:100%;margin-top:4px;color:#ccdef4}
+#info{font-size:12px;color:#99dfce}#drop{height:60px;resize:vertical;border:1px dashed #85bbc9}
+#download{resize:vertical;height:130px}#count{color:#93ded5;margin-left:auto}
+#remove{background:#5b3440}.tip{color:#90e0cc}#route{color:#8ed6ff}
+</style></head>
+<body>
+<header id="standalone" hidden><h1>GenHub · Importar desde Heimdall</h1>
+<p>Este asistente funciona en tu navegador. Revisa las tarjetas, copia la lista y pégala en el cuadro de importación del plugin en AJAZZ.</p></header>
+<div id="bar"><button class="good" id="save" disabled>Guardar</button><span id="status" role="status">Conectando con AJAZZ…</span></div>
+<p id="tip"></p><p id="route"></p>
+<div id="pair" class="block" hidden><h2>Acceso doble</h2>
+<div class="row"><label>Un toque<select id="short"></select></label><label>Mantener y soltar<select id="hold"></select></label></div>
+<small>La franja inferior de la tecla indica el segundo acceso.</small></div>
+<label>Dirección de Heimdall<input id="panel" type="url" autocomplete="off" spellcheck="false" placeholder="https://panel.example/"></label>
+<div class="row"><label><input id="favorites" type="checkbox">Solo favoritos</label><label><input id="back" type="checkbox" checked>Volver a los 12 s</label></div>
+<p id="info"></p>
+<details id="import" class="block" open><summary>Importar de Heimdall</summary>
+<p>En el navegador, abre el panel con todas las tarjetas. Pulsa Ctrl + A y Ctrl + C. Pega aquí con Ctrl + V o usa el HTML guardado con Ctrl + S.</p>
+<textarea id="drop" placeholder="Pega las tarjetas o escribe una línea por servicio&#10;Nombre | https://servidor/" spellcheck="false"></textarea>
+<div class="row"><button id="apply">Añadir texto</button><button id="html">Elegir HTML</button><input id="file" type="file" accept=".htm,.html,text/html" hidden></div>
+<small id="result">Las tarjetas nuevas se añaden al final. Las URL repetidas se omiten. Comprueba los enlaces antes de guardar.</small>
+</details>
+<div class="block">
+<div class="row"><h2>Mis servicios</h2><span id="count"></span></div>
+<p>Marca ★ para tus favoritos. Las flechas cambian el orden del selector.</p>
+<div class="row"><button id="add">+ Añadir</button></div>
+
+<div id="items"></div>
+<div class="row"><button id="copy">Copiar lista</button><button id="remove">Vaciar lista</button></div>
+<textarea id="download" readonly hidden aria-label="Lista para copiar"></textarea>
+</div>
+<small id="foot">El catálogo se comparte entre las teclas de GenHub. Se guarda localmente con el perfil. Usa direcciones web sin claves, parámetros de consulta ni webhooks. La importación es una copia puntual.</small>
+<script src="hub.js"></script><script src="settings.js"></script>
+</body></html>

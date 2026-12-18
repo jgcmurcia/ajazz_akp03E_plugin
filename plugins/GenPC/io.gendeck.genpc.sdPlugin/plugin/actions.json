@@ -1,0 +1,80 @@
+{
+  "k1": {
+    "tap": 1,
+    "hold": 2,
+    "ms": 700
+  },
+  "k2": {
+    "tap": 3,
+    "hold": 4,
+    "ms": 700
+  },
+  "k3": {
+    "tap": 5,
+    "hold": 6,
+    "ms": 700
+  },
+  "k4": {
+    "tap": 7,
+    "hold": 8,
+    "ms": 700
+  },
+  "k5": {
+    "tap": 9,
+    "hold": 10,
+    "ms": 700
+  },
+  "k6": {
+    "tap": 11,
+    "hold": 12,
+    "ms": 1500
+  },
+  "k7": {
+    "tap": 13,
+    "hold": 14,
+    "ms": 700
+  },
+  "k8": {
+    "tap": 15,
+    "hold": 16,
+    "ms": 700
+  },
+  "k9": {
+    "tap": 17,
+    "hold": 18,
+    "ms": 700
+  },
+  "k10": {
+    "tap": 19,
+    "hold": 20,
+    "ms": 700
+  },
+  "k11": {
+    "tap": 21,
+    "hold": 22,
+    "ms": 700
+  },
+  "k12": {
+    "tap": 23,
+    "hold": 24,
+    "ms": 700
+  },
+  "pestanas": {
+    "wheel": true,
+    "left": 28,
+    "right": 29,
+    "tap": 17
+  },
+  "zoom": {
+    "wheel": true,
+    "left": 25,
+    "right": 26,
+    "tap": 27
+  },
+  "escritorios": {
+    "wheel": true,
+    "left": 30,
+    "right": 31,
+    "tap": 2
+  }
+}

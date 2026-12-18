@@ -1,0 +1,175 @@
+{
+  "Actions": [
+    {
+      "Icon": "icons/descanso.png",
+      "Name": "Modo descanso",
+      "Tooltip": "Limita el volumen del reproductor al 5 % si está por encima de ese nivel. Pausa el robot si está limpiando. No programa la reanudación.",
+      "UUID": "io.gendeck.gendock.descanso",
+      "States": [
+        {
+          "Image": "icons/descanso.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    },
+    {
+      "Icon": "icons/enchufe.png",
+      "Name": "Enchufe",
+      "Tooltip": "Enciende o apaga el interruptor o enchufe elegido.",
+      "UUID": "io.gendeck.gendock.enchufe",
+      "States": [
+        {
+          "Image": "icons/enchufe.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    },
+    {
+      "Icon": "icons/base.png",
+      "Name": "Robot a la base",
+      "Tooltip": "Pide al robot que vuelva a su base salvo que ya esté allí o de camino.",
+      "UUID": "io.gendeck.gendock.base",
+      "States": [
+        {
+          "Image": "icons/base.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    },
+    {
+      "Icon": "icons/media.png",
+      "Name": "Reproducir o pausar",
+      "Tooltip": "Alterna entre reproducción y pausa en un reproductor compatible con Home Assistant.",
+      "UUID": "io.gendeck.gendock.media",
+      "States": [
+        {
+          "Image": "icons/media.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    },
+    {
+      "Icon": "icons/sai.png",
+      "Name": "SAI al móvil",
+      "Tooltip": "Envía el estado del SAI, su carga y la tensión de batería a tu grupo de notificaciones. La carga no mide la salud de la batería.",
+      "UUID": "io.gendeck.gendock.sai",
+      "States": [
+        {
+          "Image": "icons/sai.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    },
+    {
+      "Icon": "icons/flujo.png",
+      "Name": "Ejecutar flujo · n8n",
+      "Tooltip": "Activa tu flujo de n8n con una petición POST al webhook configurado.",
+      "UUID": "io.gendeck.gendock.flujo",
+      "States": [
+        {
+          "Image": "icons/flujo.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    },
+    {
+      "Icon": "icons/luces.png",
+      "Name": "Luces · brillo y encendido",
+      "Tooltip": "Gira para ajustar el brillo en pasos del 5 %. Pulsa para encender o apagar la luz.",
+      "UUID": "io.gendeck.gendock.luces",
+      "States": [
+        {
+          "Image": "icons/luces.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad",
+        "Knob"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    },
+    {
+      "Icon": "icons/prueba.png",
+      "Name": "Prueba de conexión",
+      "Tooltip": "Crea un aviso en la campana de Home Assistant sin actuar sobre ningún aparato.",
+      "UUID": "io.gendeck.gendock.prueba",
+      "States": [
+        {
+          "Image": "icons/prueba.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "10"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "PropertyInspectorPath": "settings.html"
+    }
+  ],
+  "SDKVersion": 3,
+  "Author": "Gen Suite",
+  "Name": "GenDock",
+  "Icon": "icons/luces.png",
+  "CodePath": "index.html",
+  "Description": "Home Assistant y n8n mediante webhooks locales",
+  "Category": "GenDock",
+  "CategoryIcon": "icons/luces.png",
+  "Version": "0.2.1",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "2.9"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "Actions": [
+    {
+      "Icon": "icons/panel.png",
+      "Name": "Salidas · alternar",
+      "Tooltip": "Muestra las tres salidas. Pulsa para pasar a la siguiente disponible.",
+      "UUID": "io.gendeck.genaudio.panel",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/espera.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/altavoz.png",
+      "Name": "Altavoz · sobremesa",
+      "Tooltip": "Selecciona los altavoces configurados.",
+      "UUID": "io.gendeck.genaudio.altavoz",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/espera.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/diadema.png",
+      "Name": "Auriculares",
+      "Tooltip": "Selecciona la salida de auriculares configurada.",
+      "UUID": "io.gendeck.genaudio.diadema",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/espera.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/auxiliar.png",
+      "Name": "Salida auxiliar",
+      "Tooltip": "Selecciona la salida auxiliar configurada.",
+      "UUID": "io.gendeck.genaudio.auxiliar",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/espera.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ]
+    },
+    {
+      "Icon": "icons/volumen.png",
+      "Name": "Volumen y silencio",
+      "Tooltip": "Gira para ajustar el volumen de la salida predeterminada. Pulsa para silenciar o reactivar esa salida.",
+      "UUID": "io.gendeck.genaudio.volumen",
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Knob",
+        "Keypad"
+      ],
+      "PropertyInspectorPath": "settings.html",
+      "States": [
+        {
+          "Image": "icons/espera.png",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ]
+    }
+  ],
+  "SDKVersion": 3,
+  "Name": "GenAudio",
+  "Author": "Gen Suite",
+  "Version": "0.2.1",
+  "Description": "Selector de salidas, nivel de señal, volumen y silencio de Windows.",
+  "Category": "GenAudio",
+  "CategoryIcon": "icons/panel.png",
+  "Icon": "icons/panel.png",
+  "CodePathWin": "plugin/index.js",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "Nodejs": {
+    "Version": "20"
+  }
+}
